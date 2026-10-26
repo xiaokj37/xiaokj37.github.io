@@ -336,8 +336,10 @@ redirect_from:
   </h2>
   <div class="detail-grid">
     <div class="detail-card detail-card--wide">
+      <h3 class="detail-card__heading">Reviewer</h3>
       <ul>
-        <li><strong>Reviewer:</strong> UbiComp / IMWUT 2025–2026; CHI 2026; TIOT 2025; TMC 2026.</li>
+        <li><strong>Conferences:</strong> UbiComp / IMWUT 2025–2026; CHI 2026.</li>
+        <li><strong>Journals:</strong> TIOT 2025; TMC 2026.</li>
       </ul>
     </div>
     <div class="detail-card detail-card--wide">
