@@ -340,6 +340,12 @@ redirect_from:
         <li><strong>Reviewer:</strong> UbiComp / IMWUT 2025–2026; CHI 2026; TIOT 2025; TMC 2026.</li>
       </ul>
     </div>
+    <div class="detail-card detail-card--wide">
+      <h3 class="detail-card__heading">Academic Event Organization</h3>
+      <ul>
+        <li><strong>Moderator</strong>, TIOT Special Issue Webinar on “LLM-Empowered IoT”.</li>
+      </ul>
+    </div>
   </div>
 </section>
 
