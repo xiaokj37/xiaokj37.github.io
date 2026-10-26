@@ -411,6 +411,7 @@ redirect_from:
       <ul>
         <li><strong>2026.10:</strong> <strong>UniOVA: Universal On-demand Video Analytics with Edge-Cloud Collaborative Multimodal LLM</strong> — Invited Talk at UbiComp 2026, Shanghai, China.</li>
         <li><strong>2026.10:</strong> <strong>FalconSense: Efficient Multimodal Human Action Recognition</strong> — Invited Talk at UbiComp 2026, Shanghai, China.</li>
+        <li><strong>2026.08:</strong> <strong>GRACE: QoE-Oriented Dependency-Aware IoT Application Deployment Algorithm</strong> — Invited Talk at CWSN 2026, Harbin, China.</li>
         <li><strong>2025.10:</strong> <strong>ChatCam: Embracing LLMs for Contextual Chatting-to-Camera with Interest-Oriented Video Summarization</strong> — Invited Talk at <a href="https://ubicomp.hosting.acm.org/ubicompiswc2025_wp/">UbiComp 2025</a>, Espoo, Finland.</li>
         <li><strong>2024.07:</strong> <strong>ChatIoT: Zero-code Generation of Trigger-action Based IoT Programs</strong> — Invited Talk at <a href="https://www.ubicomp.org/ubicomp-iswc-2024/">UbiComp 2024</a>, Melbourne, Australia.</li>
       </ul>
