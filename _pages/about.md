@@ -46,6 +46,11 @@ redirect_from:
   <div class="news-panel">
     <ul class="news-list">
       <li>
+        <time class="news-date" datetime="2026-12">2026.12</time>
+        <span class="news-marker" aria-hidden="true">🎉</span>
+        <span class="news-content">Our paper <strong>VentiSense: Private Voice Interaction for AI Glasses via Ventriloquial Whispered Speech</strong> was accepted to <strong>CHI 2027</strong>. Congratulations to Ruofei Peng!</span>
+      </li>
+      <li>
         <time class="news-date" datetime="2026-10">2026.10</time>
         <span class="news-marker" aria-hidden="true">🏆</span>
         <span class="news-content">Our team received the <strong>Outstanding Award</strong> at the <strong>CUHK-X Multimodal Human Activity Challenge 2026</strong>, as one of the <strong>Top 6 finalist teams</strong>!</span>
@@ -245,6 +250,16 @@ redirect_from:
     hidden
   >
     <ul class="full-publication-list">
+      <li class="full-publication-item">
+        <span class="publication-badge">CHI 2027</span>
+        <span class="publication-badge publication-badge--conference">Conference · CCF A</span>
+        <span class="publication-list-title">VentiSense: Private Voice Interaction for AI Glasses via Ventriloquial Whispered Speech</span><br>
+        <span class="publication-list-authors">Ruofei Peng, <strong class="publication-me">Kaijie Xiao</strong>, Haotian Zhong, Yi Gao, Wei Dong.</span>
+        <span class="publication-list-links">
+          <a href="#publications" title="PDF link pending">[PDF]</a>
+          <a href="#publications" title="Code link pending">[Code]</a>
+        </span>
+      </li>
       <li class="full-publication-item">
         <span class="publication-badge">ACM SenSys 2027</span>
         <span class="publication-badge publication-badge--conference">Conference · CCF B</span>
