@@ -164,7 +164,7 @@ redirect_from:
     <article class="publication-feature-card">
       <div class="publication-feature-card__content">
         <h3 class="publication-feature-card__title">Lynceus: Lightweight Visual Evidence Preservation and Retrieval for Accurate Live AI on Smart Glasses</h3>
-        <p class="publication-authors"><strong class="publication-me">Kaijie Xiao</strong>, Wenhao Zhou, Haotian Zhong, Yang Liu, Yi Gao, Wei Dong</p>
+        <p class="publication-authors"><strong class="publication-me">Kaijie Xiao</strong>, Wenhao Zhou, Haotian Zhong, Yang Liu, Yi Gao<sup>✉</sup>, Wei Dong<sup>✉</sup></p>
         <p class="publication-summary">Lightweight visual evidence preservation and retrieval for accurate live AI on smart glasses.</p>
         <div class="publication-meta-row">
           <span class="publication-venue">ACM SenSys 2027</span>
@@ -180,7 +180,7 @@ redirect_from:
     <article class="publication-feature-card">
       <div class="publication-feature-card__content">
         <h3 class="publication-feature-card__title">UniOVA: Universal On-demand Video Analytics with Edge-Cloud Collaborative Multimodal LLM</h3>
-        <p class="publication-authors"><strong class="publication-me">Kaijie Xiao</strong>, Yi Gao<sup>✉</sup>, Wei Dong</p>
+        <p class="publication-authors"><strong class="publication-me">Kaijie Xiao</strong>, Yi Gao<sup>✉</sup>, Wei Dong<sup>✉</sup></p>
         <p class="publication-summary">Universal on-demand video analytics through edge–cloud collaboration and multimodal LLMs.</p>
         <div class="publication-meta-row">
           <span class="publication-venue">IMWUT/UbiComp 2026</span>
@@ -264,7 +264,7 @@ redirect_from:
         <span class="publication-badge">ACM SenSys 2027</span>
         <span class="publication-badge publication-badge--conference">Conference · CCF B</span>
         <span class="publication-list-title">Lynceus: Lightweight Visual Evidence Preservation and Retrieval for Accurate Live AI on Smart Glasses</span><br>
-        <span class="publication-list-authors"><strong class="publication-me">Kaijie Xiao</strong>, Wenhao Zhou, Haotian Zhong, Yang Liu, Yi Gao, Wei Dong.</span>
+        <span class="publication-list-authors"><strong class="publication-me">Kaijie Xiao</strong>, Wenhao Zhou, Haotian Zhong, Yang Liu, Yi Gao<sup>✉</sup>, Wei Dong<sup>✉</sup>.</span>
         <span class="publication-list-links">
           <a href="#publications" title="PDF link pending">[PDF]</a>
           <a href="#publications" title="Code link pending">[Code]</a>
@@ -284,7 +284,7 @@ redirect_from:
         <span class="publication-badge">IMWUT/UbiComp 2026</span>
         <span class="publication-badge publication-badge--conference">Conference · CCF A</span>
         <span class="publication-list-title">UniOVA: Universal On-demand Video Analytics with Edge-Cloud Collaborative Multimodal LLM</span><br>
-        <span class="publication-list-authors"><strong class="publication-me">Kaijie Xiao</strong>, Yi Gao<sup>✉</sup>, Wei Dong.</span>
+        <span class="publication-list-authors"><strong class="publication-me">Kaijie Xiao</strong>, Yi Gao<sup>✉</sup>, Wei Dong<sup>✉</sup>.</span>
         <span class="publication-list-links">
           <a href="#publications" title="PDF link pending">[PDF]</a>
           <a href="#publications" title="Code link pending">[Code]</a>
